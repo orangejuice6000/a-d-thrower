@@ -1,7 +1,7 @@
 from pymongo import (
     MongoClient, errors, IndexModel, ASCENDING)
 from bson import ObjectId
-from base import BaseBackend
+from .base import BaseBackend
 from config import config, STATUS, rSTATUS
 from datetime import datetime
 from time import mktime
